@@ -1,0 +1,23 @@
+<svg width="900" height="520" viewBox="0 0 900 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="520" rx="34" fill="#fff6e8"/>
+  <rect x="46" y="44" width="808" height="432" rx="28" fill="#fffdf8"/>
+  <rect x="46" y="44" width="808" height="118" rx="28" fill="#123f38"/>
+  <rect x="88" y="80" width="98" height="22" rx="11" fill="#f4c76d"/>
+  <rect x="588" y="84" width="54" height="10" rx="5" fill="#a9c7ba"/>
+  <rect x="662" y="84" width="54" height="10" rx="5" fill="#a9c7ba"/>
+  <rect x="736" y="75" width="78" height="28" rx="14" fill="#f4c76d"/>
+  <rect x="86" y="204" width="294" height="38" rx="19" fill="#123f38"/>
+  <rect x="86" y="262" width="246" height="15" rx="8" fill="#9c9587"/>
+  <rect x="86" y="292" width="196" height="15" rx="8" fill="#d9cbb4"/>
+  <rect x="86" y="340" width="122" height="42" rx="21" fill="#e95c3f"/>
+  <rect x="460" y="190" width="282" height="198" rx="24" fill="#f6ead7"/>
+  <rect x="490" y="222" width="222" height="70" rx="18" fill="#123f38"/>
+  <path d="M508 292L534 248L558 292H508Z" fill="#f4c76d"/>
+  <path d="M554 292L584 236L622 292H554Z" fill="#e95c3f"/>
+  <rect x="490" y="316" width="98" height="18" rx="9" fill="#e95c3f"/>
+  <rect x="490" y="350" width="164" height="12" rx="6" fill="#b7a58a"/>
+  <rect x="88" y="418" width="154" height="32" rx="16" fill="#f6ead7"/>
+  <rect x="264" y="418" width="154" height="32" rx="16" fill="#f6ead7"/>
+  <rect x="440" y="418" width="154" height="32" rx="16" fill="#f6ead7"/>
+  <rect x="616" y="418" width="154" height="32" rx="16" fill="#f6ead7"/>
+</svg>
